@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.4.0
+
+Everyone needs to update: 0.4.0 only plays with 0.4.0.
+
+- You now see **all your teammates' weapons**, including the ones that stay around the player: Aura,
+  Frostwalker, Aegis, Chunkers, Space Noodle and Dragon's Breath.
+- New **Options** button on the Multiplayer screen.
+  - Your own settings, which only change what you see: teammate attacks (turn them off if the
+    screen gets too cluttered, [#2](https://github.com/lanterndevv/BonkCoop/issues/2)), markers
+    pointing to teammates and the names above teammates.
+  - Controls, for two players on one PC with two copies of the game: each window can use only the
+    keyboard and mouse or only one controller, and then works without focus
+    ([#3](https://github.com/lanterndevv/BonkCoop/issues/3)).
+  - Lobby rules, chosen by the host and the same for everyone: the upgrade timer (15 s, 30 s, 60 s
+    or no limit) and how long a revive takes (instant, 2 s or 5 s). The lobby shows the current rules
+    to everyone.
+  - Everything is saved in the mod's config file, so you can also change it from your mod manager.
+- Lobby: "Ready" resets for the next run (guests can press it again even before the host is back),
+  leaving or closing the lobby with Back asks first, and characters and maps show their in-game names.
+- Graveyard: guests now see the invincible ghost that shows up when the timer runs out (it was
+  missing on their screen, and other enemies near it could freeze), and Boss Curse shrines count for
+  the whole team, so coffins release the same minibosses for everyone and nobody gets a crypt key
+  before the fight is over.
+- Connection: when a teammate stops responding for a few seconds, the team panel says so; if it is the
+  host, everyone sees a warning. A teammate dropped for not responding is announced as "lost connection".
+- When you are down you can see your own revive circle, and the warning shows the revive progress.
+
 ## 0.3.1
 
 - Fixed: in 0.3.0 the **Create lobby** button did nothing (and joining failed too). Everyone on 0.3.0
