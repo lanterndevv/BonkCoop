@@ -37,13 +37,15 @@ The **Options** button on the Multiplayer screen has:
 
 They are saved in `BepInEx/config/void.bonkcoop.cfg`, so you can also change them from your mod manager.
 
-### Two players on one PC
+### Several players on one PC
 
-You can run two copies of the game on one PC (for example one per monitor), each one joining the lobby
-with its own Steam account. Normally only the window with focus responds to input. In **Options →
-Controls**, give each window its own controls: for example *keyboard & mouse* in one and *controller 1*
-in the other, or *controller 1* and *controller 2*. A window with its own controls reads them even
-without focus. The Options screen tells you which window (1 or 2) you are in.
+You can run two to four copies of the game on one PC (for example one per monitor, or split screen with
+[Nucleus Co-op](https://github.com/SplitScreen-Me/splitscreenme-nucleus)). Each copy can join a Steam lobby
+with its own Steam account, or, without Steam, use **Create local lobby** in one window and **Join local
+lobby** in the others: they connect through this PC only. Normally only the window with focus responds to
+input. In **Options → Controls**, give each window its own controls: for example *keyboard & mouse* in one
+and *controller 1* in another, or *controller 1* and *controller 2*. A window with its own controls reads
+them even without focus. The Options screen tells you which window (1 to 4) you are in.
 
 ## Rules
 

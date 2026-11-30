@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.1
+
+Everyone needs to update: 0.4.1 only plays with 0.4.1.
+
+- **Local lobby** for several copies of the game on one PC, such as split screen with Nucleus Co-op:
+  **Create local lobby** in one window and **Join local lobby** in the others. It does not use Steam, so it
+  works where Steam lobbies get stuck on "Creating lobby…"
+  ([#3](https://github.com/lanterndevv/BonkCoop/issues/3)). Not tested with Nucleus Co-op yet.
+- Controls per window now go up to four windows, and each copy knows which window it is even when every
+  copy runs from its own folder.
+
 ## 0.4.0
 
 Everyone needs to update: 0.4.0 only plays with 0.4.0.
